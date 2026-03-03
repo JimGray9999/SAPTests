@@ -1,0 +1,10 @@
+bin/
+obj/
+Screenshots/
+TestResults/
+*.user
+.vs/
+*.suo
+
+# Local config with real credentials — use User Secrets or env instead
+appsettings.json
