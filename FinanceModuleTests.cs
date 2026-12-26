@@ -16,9 +16,6 @@ namespace SAPTests.Tests;
 /// 
 /// These tests exercise the guided tour scenarios and verify
 /// that finance apps load and display expected data.
-/// 
-/// Publix's SAP team works with these exact finance modules:
-///   AP, AR, Asset Accounting, GL, Payments, Project Systems, Tax
 /// </summary>
 [TestFixture]
 [Category("Finance")]

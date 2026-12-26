@@ -15,8 +15,7 @@ namespace SAPTests.Tests;
 ///   - Procurement workflows
 /// 
 /// These modules connect to Finance (AP/AR), so testing them
-/// demonstrates understanding of SAP's cross-module integration,
-/// which is key for the Publix QA role.
+/// demonstrates understanding of SAP's cross-module integration.
 /// </summary>
 [TestFixture]
 [Category("Procurement")]
