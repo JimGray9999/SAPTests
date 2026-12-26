@@ -8,8 +8,7 @@ capabilities with modern automation tools.
 
 This framework was created to:
 1. **Learn SAP Fiori** by automating interactions with the S/4HANA Cloud trial
-2. **Practice Playwright with C#/.NET** (Publix is a .NET shop using Playwright and Selenium)
-3. **Build a portfolio piece** demonstrating SAP + automation skills for QA interviews
+2. **Practice Playwright with C#/.NET**
 
 ## Prerequisites
 
@@ -141,20 +140,12 @@ Screenshots are saved to `/Screenshots` with the test name and timestamp.
 
 ## What to Explore in the Trial
 
-For the Publix QA role, focus on these areas:
+Good areas to start with:
 
-1. **Finance Apps**: Journal entries, AP/AR, general ledger (Publix SAP team covers these)
+1. **Finance Apps**: Journal entries, AP/AR, general ledger
 2. **Quality Inspection**: Directly relevant to QA domain knowledge
 3. **Procurement**: Purchase orders, supplier management
 4. **Cross-Module Navigation**: How changes in one module affect others
-
-## Adapting for Publix Interview
-
-During the interview, you can reference:
-- "I set up a Playwright .NET framework to automate SAP Fiori testing in the trial system"
-- "I used the Page Object Model pattern to handle SAP's dynamic element IDs"
-- "I tested cross-module flows between Finance and Procurement to understand integration points"
-- "The framework captures screenshots on failure, which helps with defect documentation"
 
 ## Next Steps
 
